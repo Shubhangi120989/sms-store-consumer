@@ -1,0 +1,39 @@
+# SMS Store Consumer
+
+## API Endpoints
+
+### Get SMS History
+Retrieve all SMS messages for a given phone number.
+
+**Endpoint:**
+```
+GET /v1/user/{phoneNumber}/messages
+```
+
+**Example:**
+```
+http://localhost:3000/v1/user/+919769857233/messages
+```
+
+**Parameters:**
+- `phoneNumber` (path parameter): The phone number in E.164 format (e.g., `+919769857233`)
+
+**Response:**
+Returns a list of all SMS messages associated with the provided phone number.
+## Getting Started
+
+### Running the Service Locally
+Start the Go service using one of the following commands:
+```
+go run ./cmd/main.go
+```
+or
+```
+air
+```
+
+### Running Unit Tests
+Execute the following command to run all unit tests:
+```
+go test ./...
+```
